@@ -1,0 +1,5 @@
+Flask==3.1.2
+gunicorn==23.0.0
+numpy==2.0.2
+Pillow==12.1.1
+tensorflow-cpu==2.18.1
