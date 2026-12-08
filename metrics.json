@@ -1,0 +1,12 @@
+{
+  "training_images": 18000,
+  "validation_images": 2000,
+  "test_images": 5000,
+  "epochs_run": 11,
+  "best_validation_epoch": 7,
+  "test": {
+    "accuracy": 0.8180000185966492,
+    "auc": 0.8983591794967651,
+    "loss": 0.4048607051372528
+  }
+}
